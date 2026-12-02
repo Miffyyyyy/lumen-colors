@@ -7,18 +7,6 @@
    ```
 A professional Discord bot that provides a beautiful color role system with aesthetic color shades and reaction-based role assignment.
 
-## ✨ Features
-
-- **🎨 8 Color Families**: Red, Pink, Orange, Yellow, Green, Blue, Purple, Brown
-- **🌈 12+ Shades per Family**: Each color family has 12+ beautiful aesthetic shades
-- **⚡ Easy Setup**: Simple `/setup` command to configure the system
-- **🔄 One Role Per User**: Users can only have one color role at a time
-- **💾 Persistent Storage**: Server configurations are saved and persist through bot restarts
-- **🛡️ Professional**: Comprehensive error handling and permission checks
-- **🎯 Modular Design**: Clean, organized code structure
-
-
-### Bot Setup
 
 1. **Invite the bot to your server** with these permissions:
    - Manage Roles
@@ -67,7 +55,6 @@ A professional Discord bot that provides a beautiful color role system with aest
 ### Brown Family (🍫)
 - Chocolate, Caramel, Coffee, Tan, Beige, Chestnut, Mocha, Sienna, Khaki, Walnut, Cocoa, Pastel Brown
 
-## 🔧 Configuration
 
 ### Bot Permissions
 The bot requires these permissions:
@@ -81,68 +68,6 @@ The bot requires these permissions:
 - All color roles have **no permissions** (clean slate)
 - Roles are **not hoisted** (don't appear separately)
 - Users can only have **one color role at a time**
-
-## 📁 File Structure
-
-```
-lumen-bot/
-├── commands/
-│   ├── setup.js          # Setup command
-│   └── delete.js         # Delete command
-├── handlers/
-│   └── reactionHandler.js # Reaction event handlers
-├── utils/
-│   └── colorManager.js   # Color role management utilities
-├── config.json           # Bot configuration and color definitions
-├── index.js              # Main bot file
-├── deploy-commands.js    # Command deployment script
-├── package.json          # Dependencies
-└── README.md            # This file
-```
-
-## 🛠️ Development
-
-### Adding New Colors
-To add new color families or shades, edit the `colorFamilies` object in `config.json`:
-
-```json
-{
-  "newColor": {
-    "name": "New Color",
-    "emoji": "🎨",
-    "shades": [
-      {
-        "name": "Shade Name",
-        "hex": "#HEXCODE",
-        "emoji": "🎨"
-      }
-    ]
-  }
-}
-```
-
-
-## 🔒 Security Features
-
-- **Permission Checks**: All commands verify bot permissions
-- **Error Handling**: Comprehensive error handling throughout
-- **Rate Limiting**: Built-in delays to avoid Discord rate limits
-- **Input Validation**: All user inputs are validated
-- **Safe Role Management**: Roles are created with minimal permissions
-
-## 📊 Server Configuration Storage
-
-Server configurations are stored in `serverConfigs.json` and include:
-- Guild ID
-- Channel ID for color messages
-- Role IDs and metadata
-- Message IDs and metadata
-- Setup information (who, when)
-
-## 🤝 Support
-
-If you encounter any issues:
-join support server https://discord.gg/jaq6MxpdtD
 
 
 
