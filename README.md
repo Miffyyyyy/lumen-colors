@@ -1,6 +1,6 @@
 # Lumen - Discord Color Role Bot
 
-## 🚀 Bot Invite Link
+##  Bot Invite Link
 
 ```bash
    https://discord.com/oauth2/authorize?client_id=1392550741217906789&permissions=268528880&integration_type=0&scope=bot+applications.commands 
@@ -29,7 +29,7 @@ A professional Discord bot that provides a beautiful color role system with aest
 | `/setup #channel` | Setup color role system in specified channel | Manage Server |
 | `/delete` | Remove color role system from server | Manage Server |
 
-## 🎨 Color Families
+##  Color Families
 
 ### Red Family (🍒)
 - Cherry Red, Crimson, Ruby, Scarlet, Burgundy, Rose Red, Coral Red, Maroon, Pink Red, Blood Red, Sunset Red, Pastel Red
@@ -71,7 +71,7 @@ The bot requires these permissions:
 
 
 
-## 📝 License
+## License
 
 This project is licensed under the MIT License.
 
